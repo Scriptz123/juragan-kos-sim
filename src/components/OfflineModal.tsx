@@ -37,16 +37,16 @@ export const OfflineModal: React.FC<OfflineModalProps> = ({ summary, onClaim }) 
               +{formatRupiah(summary.rupiahEarned)}
             </p>
           </div>
-          <div className="rounded-2xl bg-rose-50 border border-rose-200 p-3">
+          <div className="card-25d rounded-2xl bg-rose-50 p-3">
             <Heart className="h-5 w-5 mx-auto text-rose-500 fill-rose-500 mb-1" />
-            <p className="text-sm font-extrabold text-rose-700">+{summary.heartsEarned} ❤️</p>
+            <p className="text-sm font-extrabold text-rose-700">+{summary.heartsEarned} Poin Hati</p>
           </div>
         </div>
 
         <button
           type="button"
           onClick={onClaim}
-          className="w-full rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 active:scale-98 py-3 text-sm font-extrabold text-white shadow-cozy transition"
+          className="btn-25d w-full rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 py-3 text-sm font-extrabold text-white shadow-cozy"
         >
           Ambil Pendapatan!
         </button>

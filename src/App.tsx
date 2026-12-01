@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Sparkles } from 'lucide-react';
 import { BottomDock } from './components/BottomDock';
 import { ChatModal } from './components/ChatModal';
 import { GameCanvas } from './components/GameCanvas';
@@ -240,7 +241,7 @@ export default function App() {
     const res = replyChat(stateRef.current, chatId, optionIndex);
     if (res) {
       soundManager.playHeart();
-      showToast(`Balasan terkirim! +${res.heartsBonus} ❤️`);
+      showToast(`Balasan terkirim! +${res.heartsBonus} Poin Hati`);
       saveGameState(stateRef.current);
       forceUiSync();
     }
@@ -260,7 +261,7 @@ export default function App() {
     soundManager.unlock();
     if (exchangeHeartsForRupiah(stateRef.current)) {
       soundManager.playCoin();
-      showToast('Berhasil tukar 30 ❤️ → Rp 450 rb!');
+      showToast('Berhasil tukar 30 Poin Hati menjadi Rp 450 rb!');
       saveGameState(stateRef.current);
       forceUiSync();
     }
@@ -295,7 +296,7 @@ export default function App() {
     <main className="relative w-full h-full overflow-hidden bg-cream-100">
       <h1 className="sr-only">Juragan Kos! — Simulasi Manajemen Kos-Kosan & Apartemen Cozy</h1>
 
-      {/* Interactive 2D Dollhouse Canvas */}
+      {/* Interactive 2.5D Dollhouse Canvas */}
       <GameCanvas
         stateRef={stateRef}
         floatingTextsRef={floatingTextsRef}
@@ -340,9 +341,10 @@ export default function App() {
               soundManager.playTap();
               setSelection({ kind: 'room', id: '101' });
             }}
-            className="pointer-events-auto rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs sm:text-sm font-extrabold px-4 py-2 shadow-cozy-lg animate-bounce"
+            className="btn-25d pointer-events-auto flex items-center gap-1.5 rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs sm:text-sm font-extrabold px-4 py-2 shadow-cozy-lg animate-bounce"
           >
-            👋 Halo Juragan! Ketuk Kamar 101 untuk terima penyewa pertamamu!
+            <Sparkles className="h-4 w-4 shrink-0" />
+            <span>Halo Juragan! Ketuk Kamar 101 untuk terima penyewa pertamamu!</span>
           </button>
         </div>
       )}

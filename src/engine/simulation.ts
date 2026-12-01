@@ -348,7 +348,7 @@ export function replyChat(
     tenant.satisfaction = Math.min(100, tenant.satisfaction + option.satisfactionBonus);
     tenant.intimacy = Math.min(100, tenant.intimacy + option.intimacyBonus);
     tenant.speechBubble = {
-      text: 'Makasih Juragan! The best banget ❤️',
+      text: 'Makasih Juragan! The best banget!',
       timer: 5,
       tone: 'happy',
     };
@@ -467,6 +467,7 @@ export function tickSimulation(state: GameState, rawDtSec: number): SimulationEv
         color: '#15803D',
         life: 0,
         maxLife: 2.2,
+        icon: 'coin',
       });
 
       if (tenant.satisfaction >= 75) {
@@ -476,10 +477,11 @@ export function tickSimulation(state: GameState, rawDtSec: number): SimulationEv
           id: nextUid('flt'),
           x: room.insidePoint.x + 26,
           y: room.insidePoint.y - 42,
-          text: `+${bonusHeart} ❤️`,
+          text: `+${bonusHeart}`,
           color: '#E11D48',
           life: 0,
           maxLife: 2.0,
+          icon: 'heart',
         });
       }
     }
@@ -549,6 +551,7 @@ export function tickSimulation(state: GameState, rawDtSec: number): SimulationEv
           color: '#15803D',
           life: 0,
           maxLife: 1.9,
+          icon: 'coin',
         });
         events.soundEvents.push('coin');
 
@@ -561,10 +564,11 @@ export function tickSimulation(state: GameState, rawDtSec: number): SimulationEv
               id: nextUid('flt'),
               x: fac.bounds.x + fac.bounds.w / 2 + 24,
               y: fac.bounds.y + 18,
-              text: '+1 ❤️',
+              text: '+1',
               color: '#E11D48',
               life: 0,
               maxLife: 1.8,
+              icon: 'heart',
             });
           }
           // Send tenant back to their room via A*

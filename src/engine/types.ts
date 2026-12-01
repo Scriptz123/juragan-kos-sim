@@ -206,6 +206,7 @@ export interface FloatingText {
   color: string;
   life: number;
   maxLife: number;
+  icon?: 'coin' | 'heart';
 }
 
 export interface GameStats {

@@ -1,5 +1,6 @@
 import React from 'react';
 import {
+  AlertTriangle,
   Droplets,
   Heart,
   Maximize2,
@@ -45,7 +46,7 @@ export const TopHud: React.FC<TopHudProps> = ({
       <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-2">
         {/* Left: Currency & Hearts */}
         <div className="pointer-events-auto flex items-center gap-1.5 sm:gap-2">
-          <div className="flex items-center gap-1.5 rounded-2xl bg-cream-50/95 backdrop-blur-md border-2 border-cocoa-700/15 px-3 py-1.5 shadow-cozy">
+          <div className="pill-25d flex items-center gap-1.5 rounded-2xl bg-cream-50/95 backdrop-blur-md px-3 py-1.5 shadow-cozy">
             <div className="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
               <Wallet className="h-3.5 w-3.5" />
             </div>
@@ -57,8 +58,8 @@ export const TopHud: React.FC<TopHudProps> = ({
           <button
             type="button"
             onClick={onOpenReports}
-            title="Tukar 30 ❤️ jadi Rp 450 rb"
-            className="flex items-center gap-1.5 rounded-2xl bg-cream-50/95 hover:bg-rose-50 active:scale-95 transition backdrop-blur-md border-2 border-cocoa-700/15 px-2.5 sm:px-3 py-1.5 shadow-cozy"
+            title="Tukar 30 Poin Hati jadi Rp 450 rb"
+            className="pill-25d flex items-center gap-1.5 rounded-2xl bg-cream-50/95 hover:bg-rose-50 active:translate-y-0.5 transition backdrop-blur-md px-2.5 sm:px-3 py-1.5 shadow-cozy"
           >
             <Heart className="h-4 w-4 fill-rose-500 text-rose-500" />
             <span className="text-xs sm:text-sm font-extrabold text-rose-600 tabular-nums">
@@ -70,10 +71,10 @@ export const TopHud: React.FC<TopHudProps> = ({
           <button
             type="button"
             onClick={() => onSelectUtility('electric')}
-            className={`hidden md:flex items-center gap-1 rounded-2xl px-2.5 py-1.5 text-xs font-bold border-2 shadow-cozy transition ${
+            className={`pill-25d hidden md:flex items-center gap-1 rounded-2xl px-2.5 py-1.5 text-xs font-bold shadow-cozy transition ${
               metrics.electricOverload
-                ? 'bg-red-100 border-red-400 text-red-700 animate-pulse'
-                : 'bg-cream-50/95 border-cocoa-700/15 text-cocoa-800 hover:bg-amber-50'
+                ? 'bg-red-100 !border-red-500 text-red-700 animate-pulse'
+                : 'bg-cream-50/95 text-cocoa-800 hover:bg-amber-50'
             }`}
           >
             <Zap className="h-3.5 w-3.5 text-amber-500" />
@@ -85,10 +86,10 @@ export const TopHud: React.FC<TopHudProps> = ({
           <button
             type="button"
             onClick={() => onSelectUtility('water')}
-            className={`hidden md:flex items-center gap-1 rounded-2xl px-2.5 py-1.5 text-xs font-bold border-2 shadow-cozy transition ${
+            className={`pill-25d hidden md:flex items-center gap-1 rounded-2xl px-2.5 py-1.5 text-xs font-bold shadow-cozy transition ${
               metrics.waterOverload
-                ? 'bg-red-100 border-red-400 text-red-700 animate-pulse'
-                : 'bg-cream-50/95 border-cocoa-700/15 text-cocoa-800 hover:bg-sky-50'
+                ? 'bg-red-100 !border-red-500 text-red-700 animate-pulse'
+                : 'bg-cream-50/95 text-cocoa-800 hover:bg-sky-50'
             }`}
           >
             <Droplets className="h-3.5 w-3.5 text-sky-500" />
@@ -100,8 +101,7 @@ export const TopHud: React.FC<TopHudProps> = ({
 
         {/* Right: Clock, Speed Controls, Sound & Fit Camera */}
         <div className="pointer-events-auto flex items-center gap-1.5">
-          {/* Day & Time */}
-          <div className="flex items-center gap-1.5 rounded-2xl bg-cream-50/95 backdrop-blur-md border-2 border-cocoa-700/15 px-2.5 sm:px-3 py-1.5 shadow-cozy">
+          <div className="pill-25d flex items-center gap-1.5 rounded-2xl bg-cream-50/95 backdrop-blur-md px-2.5 sm:px-3 py-1.5 shadow-cozy">
             {isNight ? (
               <Moon className="h-3.5 w-3.5 text-indigo-500" />
             ) : isSunset ? (
@@ -114,8 +114,7 @@ export const TopHud: React.FC<TopHudProps> = ({
             </span>
           </div>
 
-          {/* Speed Selector */}
-          <div className="flex items-center rounded-2xl bg-cream-50/95 backdrop-blur-md border-2 border-cocoa-700/15 p-0.5 shadow-cozy">
+          <div className="pill-25d flex items-center rounded-2xl bg-cream-50/95 backdrop-blur-md p-0.5 shadow-cozy">
             <button
               type="button"
               onClick={onTogglePause}
@@ -144,12 +143,11 @@ export const TopHud: React.FC<TopHudProps> = ({
             ))}
           </div>
 
-          {/* Sound & Reset Camera */}
           <button
             type="button"
             onClick={onToggleSound}
             aria-label="Suara"
-            className="rounded-2xl bg-cream-50/95 hover:bg-cream-200 active:scale-95 transition border-2 border-cocoa-700/15 p-2 shadow-cozy text-cocoa-800"
+            className="pill-25d rounded-2xl bg-cream-50/95 hover:bg-cream-200 active:translate-y-0.5 transition p-2 shadow-cozy text-cocoa-800"
           >
             {state.soundEnabled ? (
               <Volume2 className="h-4 w-4" />
@@ -163,24 +161,27 @@ export const TopHud: React.FC<TopHudProps> = ({
             onClick={onResetCamera}
             aria-label="Fokus Peta"
             title="Reset Kamera"
-            className="hidden sm:flex rounded-2xl bg-cream-50/95 hover:bg-cream-200 active:scale-95 transition border-2 border-cocoa-700/15 p-2 shadow-cozy text-cocoa-800"
+            className="pill-25d hidden sm:flex rounded-2xl bg-cream-50/95 hover:bg-cream-200 active:translate-y-0.5 transition p-2 shadow-cozy text-cocoa-800"
           >
             <Maximize2 className="h-4 w-4" />
           </button>
         </div>
       </div>
 
-      {/* Mobile overload banner if electric or water overloaded */}
+      {/* Mobile overload banner */}
       {(metrics.electricOverload || metrics.waterOverload) && (
         <div className="pointer-events-auto mx-auto mt-1.5 max-w-md md:hidden">
           <button
             type="button"
             onClick={() => onSelectUtility(metrics.electricOverload ? 'electric' : 'water')}
-            className="w-full rounded-xl bg-red-600/95 px-3 py-1.5 text-center text-xs font-bold text-white shadow-cozy animate-pulse"
+            className="btn-25d w-full flex items-center justify-center gap-1.5 rounded-xl bg-red-600/95 px-3 py-1.5 text-center text-xs font-bold text-white shadow-cozy animate-pulse"
           >
-            ⚠️ {metrics.electricOverload ? 'Listrik Overload! ' : ''}
-            {metrics.waterOverload ? 'Air Toren Kurang! ' : ''}
-            Ketuk untuk upgrade utilitas
+            <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
+            <span>
+              {metrics.electricOverload ? 'Listrik Overload! ' : ''}
+              {metrics.waterOverload ? 'Air Toren Kurang! ' : ''}
+              Ketuk untuk upgrade utilitas
+            </span>
           </button>
         </div>
       )}

@@ -21,7 +21,7 @@ export const ChatModal: React.FC<ChatModalProps> = ({ chats, onReply, onClose })
               <MessageCircle className="h-5 w-5" />
             </div>
             <div>
-              <h2 className="text-base font-extrabold leading-tight">Grup Anak Kos Melati 🏡</h2>
+              <h2 className="text-base font-extrabold leading-tight">Grup Anak Kos Melati</h2>
               <p className="text-[11px] text-white/85 font-semibold">
                 Balas curhatan buat bonus Rupiah, Poin Hati, & kepuasan!
               </p>

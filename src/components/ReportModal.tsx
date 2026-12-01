@@ -34,7 +34,7 @@ export const ReportModal: React.FC<ReportModalProps> = ({
               <BarChart3 className="h-5 w-5" />
             </div>
             <div>
-              <h2 className="text-base font-extrabold leading-tight">Laporan Keuangan & Tukar ❤️</h2>
+              <h2 className="text-base font-extrabold leading-tight">Laporan Keuangan & Tukar Hati</h2>
               <p className="text-[11px] text-cream-200/85 font-semibold">
                 Ringkasan usaha Hari {state.day} • Auto-save aktif
               </p>
@@ -51,7 +51,7 @@ export const ReportModal: React.FC<ReportModalProps> = ({
 
         <div className="cozy-scroll flex-1 overflow-y-auto p-4 space-y-4 safe-bottom">
           {/* Tukar Poin Hati Card */}
-          <div className="rounded-2xl bg-gradient-to-br from-rose-50 to-amber-50 border-2 border-rose-200 p-4 space-y-3">
+          <div className="card-25d rounded-2xl bg-gradient-to-br from-rose-50 to-amber-50 p-4 space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-rose-500 text-white shadow">
@@ -59,13 +59,16 @@ export const ReportModal: React.FC<ReportModalProps> = ({
                 </div>
                 <div>
                   <h3 className="text-sm font-extrabold text-cocoa-900">Tukar Poin Hati</h3>
-                  <p className="text-xs font-bold text-rose-700">
-                    {HEART_EXCHANGE_COST} ❤️ → {formatRupiah(HEART_EXCHANGE_RUPIAH)}
+                  <p className="text-xs font-bold text-rose-700 flex items-center gap-1">
+                    <span>{HEART_EXCHANGE_COST}</span>
+                    <Heart className="h-3.5 w-3.5 fill-rose-500 text-rose-500 inline" />
+                    <span>→ {formatRupiah(HEART_EXCHANGE_RUPIAH)}</span>
                   </p>
                 </div>
               </div>
-              <span className="rounded-xl bg-white px-3 py-1 text-xs font-extrabold text-rose-600 border border-rose-200">
-                Punya {state.hearts} ❤️
+              <span className="flex items-center gap-1 rounded-xl bg-white px-3 py-1 text-xs font-extrabold text-rose-600 border border-rose-200">
+                Punya {state.hearts}
+                <Heart className="h-3.5 w-3.5 fill-rose-500 text-rose-500" />
               </span>
             </div>
 
@@ -73,10 +76,12 @@ export const ReportModal: React.FC<ReportModalProps> = ({
               type="button"
               disabled={!canExchange}
               onClick={onExchangeHearts}
-              className="w-full flex items-center justify-center gap-2 rounded-xl bg-rose-500 hover:bg-rose-600 disabled:bg-cocoa-700/15 disabled:text-cocoa-700/45 py-2.5 text-xs font-extrabold text-white shadow transition active:scale-98"
+              className="btn-25d w-full flex items-center justify-center gap-2 rounded-xl bg-rose-500 hover:bg-rose-600 disabled:bg-cocoa-700/15 disabled:text-cocoa-700/45 py-2.5 text-xs font-extrabold text-white shadow"
             >
               <ArrowRightLeft className="h-4 w-4" />
-              Tukar {HEART_EXCHANGE_COST} ❤️ jadi {formatRupiah(HEART_EXCHANGE_RUPIAH)}
+              <span>
+                Tukar {HEART_EXCHANGE_COST} Poin Hati jadi {formatRupiah(HEART_EXCHANGE_RUPIAH)}
+              </span>
             </button>
           </div>
 

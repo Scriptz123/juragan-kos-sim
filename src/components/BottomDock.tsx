@@ -1,5 +1,5 @@
 import React from 'react';
-import { BarChart3, CheckSquare, Compass, MessageCircle, Zap } from 'lucide-react';
+import { BarChart3, CheckSquare, Compass, Heart, MessageCircle, Zap } from 'lucide-react';
 import { getUtilityMetrics } from '../engine/economy';
 import { GameState } from '../engine/types';
 
@@ -28,7 +28,7 @@ export const BottomDock: React.FC<BottomDockProps> = ({
   return (
     <nav className="pointer-events-none fixed bottom-0 left-0 right-0 z-20 safe-bottom safe-x">
       <div className="mx-auto max-w-md sm:max-w-lg">
-        <div className="pointer-events-auto flex items-center justify-around gap-1 rounded-3xl bg-cream-50/95 backdrop-blur-md border-2 border-cocoa-700/15 px-2 py-1.5 shadow-cozy-lg">
+        <div className="pill-25d pointer-events-auto flex items-center justify-around gap-1 rounded-3xl bg-cream-50/95 backdrop-blur-md px-2 py-1.5 shadow-cozy-lg">
           <DockButton
             icon={<MessageCircle className="h-5 w-5" />}
             label="Grup Kos"
@@ -46,7 +46,9 @@ export const BottomDock: React.FC<BottomDockProps> = ({
           <DockButton
             icon={<BarChart3 className="h-5 w-5" />}
             label="Laporan"
-            badge={state.hearts >= 30 ? '❤️' : undefined}
+            badge={
+              state.hearts >= 30 ? <Heart className="h-2.5 w-2.5 fill-white text-white" /> : undefined
+            }
             badgeColor="bg-rose-500"
             onClick={onOpenReports}
           />
@@ -71,7 +73,7 @@ export const BottomDock: React.FC<BottomDockProps> = ({
 interface DockButtonProps {
   icon: React.ReactNode;
   label: string;
-  badge?: number | string;
+  badge?: React.ReactNode;
   badgeColor?: string;
   onClick: () => void;
 }
@@ -86,7 +88,7 @@ const DockButton: React.FC<DockButtonProps> = ({
   <button
     type="button"
     onClick={onClick}
-    className="relative flex flex-1 flex-col items-center justify-center gap-0.5 rounded-2xl py-1.5 px-1 text-cocoa-800 hover:bg-cream-200/80 active:scale-95 transition"
+    className="relative flex flex-1 flex-col items-center justify-center gap-0.5 rounded-2xl py-1.5 px-1 text-cocoa-800 hover:bg-cream-200/80 active:translate-y-0.5 transition"
   >
     <div className="relative">
       {icon}

@@ -138,10 +138,10 @@ export const TENANT_ARCHETYPES: Record<TenantArchetypeId, ArchetypeDef> = {
     speechLines: {
       room: ['Revisi lagi nih...', 'Bab 4 kapan kelar ya', 'Nugas ditemani lo-fi'],
       warkop: ['Es kopi susu gula aren!', 'Numpang WiFi warkop ah'],
-      laundry: ['Baju numpuk seminggu 😅', 'Wangi banget cuciannya!'],
+      laundry: ['Baju numpuk seminggu nih', 'Wangi banget cuciannya!'],
       minimarket: ['Stok Indomie akhir bulan', 'Beli galon & roti tawar'],
       gym: ['Biar gak jompo ngetik terus'],
-      overload: ['Waduh listrik jeglek! ⚡', 'Airnya kok kecil banget? 💧'],
+      overload: ['Waduh listrik jeglek!', 'Airnya kok kecil banget?'],
     },
   },
   scbd: {
@@ -160,7 +160,7 @@ export const TENANT_ARCHETYPES: Record<TenantArchetypeId, ArchetypeDef> = {
       warkop: ['Americano less ice ya!', 'Cold brew sebelum standup'],
       laundry: ['Titip kemeja kerja express', 'Setrika licin mantap!'],
       minimarket: ['Beli salad & air mineral', 'Top-up e-money dulu'],
-      gym: ['Cardio 30 menit dulu 💪', 'Bakar kalori habis lembur!'],
+      gym: ['Cardio 30 menit dulu!', 'Bakar kalori habis lembur!'],
       overload: ['Duh lagi meeting mati lampu!', 'Mau mandi airnya mampet!'],
     },
   },
@@ -179,9 +179,9 @@ export const TENANT_ARCHETYPES: Record<TenantArchetypeId, ArchetypeDef> = {
       room: ['Cari palet warna cozy~', 'Klien minta revisi minor', 'Meja kerjanya pewe!'],
       warkop: ['Matcha latte + croissant!', 'Nongkrong cari moodboard'],
       laundry: ['Laundry kiloan super praktis'],
-      minimarket: ['Cemilan tengah malam 🍪', 'Beli teh kotak & keripik'],
+      minimarket: ['Cemilan tengah malam!', 'Beli teh kotak & keripik'],
       gym: ['Stretching punggung dulu'],
-      overload: ['Yah file belum ke-save! ⚡', 'Air habis pas mau cuci kuas'],
+      overload: ['Yah file belum ke-save!', 'Air habis pas mau cuci kuas'],
     },
   },
   barista: {
@@ -197,7 +197,7 @@ export const TENANT_ARCHETYPES: Record<TenantArchetypeId, ArchetypeDef> = {
     ],
     speechLines: {
       room: ['Istirahat habis shift pagi', 'Lagi coba resep cookies'],
-      warkop: ['Cicipin beans baru nih ☕', 'Ngobrol sama anak warkop'],
+      warkop: ['Cicipin beans baru nih!', 'Ngobrol sama anak warkop'],
       laundry: ['Cuci apron biar kinclong'],
       minimarket: ['Beli susu UHT & mentega', 'Belanja bahan baking'],
       gym: ['Biar kuat berdiri seharian'],
@@ -216,12 +216,12 @@ export const TENANT_ARCHETYPES: Record<TenantArchetypeId, ArchetypeDef> = {
       'Sering review jajanan sekitar, bikin kosan makin hits!',
     ],
     speechLines: {
-      room: ['Halo guys, room tour yuk!', 'Lagi edit video reels ✨', 'Lighting kamar cakep!'],
-      warkop: ['Foto kopi dulu baru minum 📸', 'Kafe senja estetik banget!'],
+      room: ['Halo guys, room tour yuk!', 'Lagi edit video reels!', 'Lighting kamar cakep!'],
+      warkop: ['Foto kopi dulu baru minum!', 'Kafe senja estetik banget!'],
       laundry: ['Biar outfit konten selalu fresh'],
       minimarket: ['Review jajanan viral!', 'Beli minuman segar dulu'],
-      gym: ['Konten workout rutin! 🔥'],
-      overload: ['Ringlight mati! Listrik overload!', 'Air mati gak bisa skincare-an 😭'],
+      gym: ['Konten workout rutin!'],
+      overload: ['Ringlight mati! Listrik overload!', 'Air mati gak bisa skincare-an!'],
     },
   },
   engineer: {
@@ -237,11 +237,11 @@ export const TENANT_ARCHETYPES: Record<TenantArchetypeId, ArchetypeDef> = {
     ],
     speechLines: {
       room: ['Deploy Jumat aman gak ya?', 'Nge-fix bug sambil ngemil', 'Setup meja mantap!'],
-      warkop: ['Double shot espresso ☕', 'Ngoding santai di kafe'],
+      warkop: ['Double shot espresso!', 'Ngoding santai di kafe'],
       laundry: ['Drop baju biar fokus coding'],
       minimarket: ['Beli kopi kaleng & snack'],
       gym: ['Biar gak pegel duduk 8 jam'],
-      overload: ['Server lokal mati! Listrik drop!', 'Air mampet nih juragan 💧'],
+      overload: ['Server lokal mati! Listrik drop!', 'Air mampet nih juragan!'],
     },
   },
 };
@@ -681,10 +681,10 @@ export interface ChatTemplate {
 
 export const CHAT_TEMPLATES: ChatTemplate[] = [
   {
-    text: 'Juragaaan, WiFi lagi agak ngadat nih padahal aku lagi upload revisi skripsi 😭',
+    text: 'Juragaaan, WiFi lagi agak ngadat nih padahal aku lagi upload revisi skripsi!',
     options: [
       {
-        label: 'Siap! Juragan restart router & upgrade paket sekarang 🚀',
+        label: 'Siap! Juragan restart router & upgrade paket sekarang',
         replyText: 'Mantap! Router sudah di-restart & bandwidth ditambahin biar ngebut!',
         rupiahBonus: 65_000,
         heartsBonus: 6,
@@ -702,10 +702,10 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Waduh mendung banget nih, jemuran aku di balkon aman gak ya? Lagi di luar soalnya 🌧️',
+    text: 'Waduh mendung banget nih, jemuran aku di balkon aman gak ya? Lagi di luar soalnya.',
     options: [
       {
-        label: 'Aman! Udah Juragan bantu angkat ke tempat teduh 👌',
+        label: 'Aman! Udah Juragan bantu angkat ke tempat teduh',
         replyText: 'Tenang aja, jemurannya udah Juragan angkat kok biar gak kehujanan!',
         rupiahBonus: 50_000,
         heartsBonus: 8,
@@ -723,10 +723,10 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Guys ada yang mau nitip gorengan atau martabak manis gak? Aku baru turun dari stasiun nih 🥞',
+    text: 'Guys ada yang mau nitip gorengan atau martabak manis gak? Aku baru turun dari stasiun nih!',
     options: [
       {
-        label: 'Juragan ikut patungan! Beliin sekalian buat anak kos lain 🎉',
+        label: 'Juragan ikut patungan! Beliin sekalian buat anak kos lain',
         replyText: 'Wah asik! Ini Juragan tambahin uang jajan biar semua kebagian martabak!',
         rupiahBonus: 80_000,
         heartsBonus: 10,
@@ -744,10 +744,10 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Juragan, makasih banget kamarnya sekarang makin cozy! Temen kantor pada nanya masih ada kamar kosong gak 😍',
+    text: 'Juragan, makasih banget kamarnya sekarang makin cozy! Temen kantor pada nanya masih ada kamar kosong gak.',
     options: [
       {
-        label: 'Wah makasih promosinya! Kasih bonus referral nih 💸',
+        label: 'Wah makasih promosinya! Kasih bonus referral nih',
         replyText: 'Ajak aja main ke sini! Kalau jadi ngekos, Juragan traktir kopi seminggu!',
         rupiahBonus: 150_000,
         heartsBonus: 7,
@@ -755,7 +755,7 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
         intimacyBonus: 10,
       },
       {
-        label: 'Seneng dengernya! Bintang lima ya review-nya haha ⭐',
+        label: 'Seneng dengernya! Bintang lima ya review-nya haha',
         replyText: 'Alhamdulillah kalau betah! Doain Juragan bisa buka Blok B juga ya!',
         rupiahBonus: 90_000,
         heartsBonus: 9,
@@ -765,10 +765,10 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Info dong, galon air di kamar habis nih, Minimarket masih ada stok gak ya? 💧',
+    text: 'Info dong, galon air di kamar habis nih, Minimarket masih ada stok gak ya?',
     options: [
       {
-        label: 'Ada dong! Biar langsung diantar ke depan pintu kamar 🚚',
+        label: 'Ada dong! Biar langsung diantar ke depan pintu kamar',
         replyText: 'Langsung meluncur ke depan kamar ya, biar gak capek angkat galon!',
         rupiahBonus: 75_000,
         heartsBonus: 8,
@@ -786,10 +786,10 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Hari ini gajian! Yuk malem minggu kita BBQ-an kecil di halaman kos, boleh gak Juragan? 🍢',
+    text: 'Hari ini gajian! Yuk malem minggu kita BBQ-an kecil di halaman kos, boleh gak Juragan?',
     options: [
       {
-        label: 'Boleh banget! Juragan siapin arang & minuman dinginnya 🥤',
+        label: 'Boleh banget! Juragan siapin arang & minuman dinginnya',
         replyText: 'Gaspol! Halaman udah bersih, Juragan sumbang sosis & es teh manis!',
         rupiahBonus: 100_000,
         heartsBonus: 11,
@@ -797,7 +797,7 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
         intimacyBonus: 15,
       },
       {
-        label: 'Boleh, asal jam 10 malem tetap tenang & beres-beres ya 👍',
+        label: 'Boleh, asal jam 10 malem tetap tenang & beres-beres ya',
         replyText: 'Siap boleh banget, yang penting tetap jaga kebersihan & kenyamanan bareng ya!',
         rupiahBonus: 135_000,
         heartsBonus: 6,
@@ -807,7 +807,7 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Kopi susu di Warkop Senja makin enak aja sih, bikin semangat kerja tiap pagi ☕✨',
+    text: 'Kopi susu di Warkop Senja makin enak aja sih, bikin semangat kerja tiap pagi!',
     options: [
       {
         label: 'Mantap! Nanti Juragan tambahin menu roti bakar baru!',
@@ -828,10 +828,10 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
     ],
   },
   {
-    text: 'Juragan, acungan jempol buat kebersihan kosan minggu ini! Wangi & adem banget 🌿',
+    text: 'Juragan, acungan jempol buat kebersihan kosan minggu ini! Wangi & adem banget.',
     options: [
       {
-        label: 'Terima kasih banyak! Semua berkat penghuni yang kompak ❤️',
+        label: 'Terima kasih banyak! Semua berkat penghuni yang kompak',
         replyText: 'Makasih ya! Anak-anak kos di sini juga rajin jaga kebersihan kok!',
         rupiahBonus: 90_000,
         heartsBonus: 10,
@@ -840,7 +840,7 @@ export const CHAT_TEMPLATES: ChatTemplate[] = [
       },
       {
         label: 'Siap, bulan depan kita tambahin tanaman hias lagi!',
-        replyText: 'Biar makin asri kayak vila Ubud versi kos-kosan! 🌿',
+        replyText: 'Biar makin asri kayak vila Ubud versi kos-kosan!',
         rupiahBonus: 140_000,
         heartsBonus: 6,
         satisfactionBonus: 8,

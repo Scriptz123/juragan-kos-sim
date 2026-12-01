@@ -1,11 +1,20 @@
 import React, { useMemo, useState } from 'react';
 import {
   ArrowUpCircle,
+  Clock,
+  Coffee,
   Droplets,
+  Dumbbell,
+  Footprints,
   Heart,
+  Laptop,
   LockOpen,
+  Moon,
   RefreshCw,
+  Shirt,
+  ShoppingBag,
   Smile,
+  Sofa,
   Sparkles,
   UserCheck,
   UserMinus,
@@ -717,16 +726,20 @@ const TenantInspector: React.FC<{
   if (!tenant) return null;
   const arch = TENANT_ARCHETYPES[tenant.archetype];
 
-  const activityLabels: Record<string, string> = {
-    tidur: 'Sedang tidur pulas 😴',
-    santai: 'Santai di kamar 🛋️',
-    kerja: 'Fokus kerja / nugas 💻',
-    jalan: 'Berjalan di Jl. Melati 🚶',
-    antre: 'Mengantre di fasilitas ⏳',
-    jajan_warkop: 'Ngopi di Warkop Senja ☕',
-    nyuci_laundry: 'Nyuci di Laundry Kilat 🧺',
-    belanja_minimarket: 'Belanja di Minimarket 🛒',
-    olahraga_gym: 'Olahraga di KosFit Gym 💪',
+  const activityMeta: Record<string, { label: string; icon: React.ReactNode }> = {
+    tidur: { label: 'Sedang tidur pulas', icon: <Moon className="h-4 w-4 text-indigo-500 shrink-0" /> },
+    santai: { label: 'Santai di kamar', icon: <Sofa className="h-4 w-4 text-terracotta-500 shrink-0" /> },
+    kerja: { label: 'Fokus kerja / nugas', icon: <Laptop className="h-4 w-4 text-sky-600 shrink-0" /> },
+    jalan: { label: 'Berjalan di Jl. Melati', icon: <Footprints className="h-4 w-4 text-emerald-600 shrink-0" /> },
+    antre: { label: 'Mengantre di fasilitas', icon: <Clock className="h-4 w-4 text-amber-600 shrink-0" /> },
+    jajan_warkop: { label: 'Ngopi di Warkop Senja', icon: <Coffee className="h-4 w-4 text-amber-700 shrink-0" /> },
+    nyuci_laundry: { label: 'Nyuci di Laundry Kilat', icon: <Shirt className="h-4 w-4 text-sky-500 shrink-0" /> },
+    belanja_minimarket: { label: 'Belanja di Minimarket', icon: <ShoppingBag className="h-4 w-4 text-emerald-600 shrink-0" /> },
+    olahraga_gym: { label: 'Olahraga di KosFit Gym', icon: <Dumbbell className="h-4 w-4 text-rose-600 shrink-0" /> },
+  };
+  const currentAct = activityMeta[tenant.activity] ?? {
+    label: tenant.activity,
+    icon: <Sparkles className="h-4 w-4 text-terracotta-500 shrink-0" />,
   };
 
   return (
@@ -756,9 +769,9 @@ const TenantInspector: React.FC<{
       </div>
 
       <div className="p-4 space-y-3 safe-bottom">
-        <div className="rounded-2xl bg-cream-100 p-3 flex items-center gap-2 text-xs font-bold text-cocoa-800">
-          <Sparkles className="h-4 w-4 text-terracotta-500 shrink-0" />
-          <span>{activityLabels[tenant.activity] ?? tenant.activity}</span>
+        <div className="card-25d rounded-2xl bg-cream-100 p-3 flex items-center gap-2 text-xs font-bold text-cocoa-800">
+          {currentAct.icon}
+          <span>{currentAct.label}</span>
         </div>
 
         <div className="space-y-2">
@@ -792,7 +805,7 @@ const TenantInspector: React.FC<{
         <button
           type="button"
           onClick={() => onJumpRoom(tenant.roomId)}
-          className="w-full rounded-xl bg-terracotta-500 hover:bg-terracotta-600 py-2.5 text-xs font-extrabold text-white shadow transition"
+          className="btn-25d w-full rounded-xl bg-terracotta-500 hover:bg-terracotta-600 py-2.5 text-xs font-extrabold text-white shadow"
         >
           Lihat & Upgrade Kamar {tenant.roomId}
         </button>
