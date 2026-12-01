@@ -1,0 +1,21 @@
+{
+  "name": "Juragan Kos! — Simulasi Kos-Kosan Cozy",
+  "short_name": "Juragan Kos!",
+  "description": "Bangun kos-kosan & apartemen cozy khas Indonesia, kelola fasilitas komersial, dan bahagiakan anak kos!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF7ED",
+  "theme_color": "#D96B4B",
+  "lang": "id",
+  "categories": ["games", "simulation"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
